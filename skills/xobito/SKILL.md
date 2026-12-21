@@ -15,7 +15,7 @@ Use the `xobito` MCP tools. Connect via OAuth (approval page) on first use.
 5. **Sends are async.** "queued" is not "delivered". Check message status or webhooks for delivery.
 6. **Respect consent.** broadcast_send has NO opt-in check. Only include contacts who have agreed to marketing messages (check consent/status first); never opt a contact in on their behalf. Max 500 recipients per broadcast_send call.
 7. **Errors:** match on HTTP status; 402 = wallet/subscription, 409 = duplicate/conflict, 422 = fix inputs and retry.
-8. Deleting contacts or chats, billing, API keys, webhooks, and roles are not available here; direct the user to the Xobito dashboard. Cancelling only stops messages not yet sent.
+8. Deleting contacts or chats, billing, API keys, webhooks, and changing roles or permissions are not available here (roles and users are read-only); direct the user to the Xobito dashboard. Cancelling only stops messages not yet sent.
 
 ## Common workflows
 - **Follow up a lead:** find contact -> read chat history -> draft reply -> confirm -> send (service if in window, else template).
