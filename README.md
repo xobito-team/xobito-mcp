@@ -4,7 +4,7 @@ Connects Claude to your Xobito workspace through the hosted Xobito MCP server at
 
 ## Install
 - **Claude.ai, Desktop, Mobile:** Settings > Connectors > Xobito (once listed), or add a custom connector with the URL above.
-- **Claude Code:** `/plugin marketplace add xobito-team/xobito-claude-plugin`, then `/plugin install xobito@xobito-plugins`. Run `/mcp` and authenticate `xobito`.
+- **Claude Code:** `/plugin marketplace add xobito-team/xobito-mcp`, then `/plugin install xobito@xobito-plugins`. Run `/mcp` and authenticate `xobito`.
 
 ## What it does
 Look up contacts and chats, read conversations, send WhatsApp template or in-window service messages, create and monitor broadcasts, manage tasks, catalog and products. The bundled skill makes Claude confirm recipient, text and audience size before anything is sent.
