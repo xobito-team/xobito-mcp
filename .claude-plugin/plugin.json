@@ -1,0 +1,16 @@
+{
+  "name": "xobito",
+  "displayName": "Xobito",
+  "version": "0.1.0",
+  "description": "Run your Xobito WhatsApp business from Claude: contacts, chats, templates, broadcasts, tasks and catalog.",
+  "author": { "name": "Xobito", "url": "https://xobito.com" },
+  "homepage": "https://xobito.com/docs/developer/mcp",
+  "repository": "https://github.com/xobito-team/xobito-claude-plugin",
+  "license": "MIT",
+  "keywords": ["whatsapp", "crm", "broadcast", "messaging", "xobito"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://xobito.com/docs/developer/mcp",
+  "supportUrl": "https://xobito.com/docs/support/overview",
+  "privacyPolicyUrl": "https://xobito.com/privacy-policy",
+  "termsOfServiceUrl": "https://xobito.com/terms-conditions"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "xobito-plugins",
+  "description": "Official Xobito plugins for Claude Code",
+  "owner": { "name": "Xobito" },
+  "plugins": [
+    { "name": "xobito", "source": "./", "description": "Run your Xobito WhatsApp business from Claude" }
+  ]
+}

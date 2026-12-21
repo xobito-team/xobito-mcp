@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xobito": {
+      "type": "http",
+      "url": "https://mcp.xobito.com/mcp"
+    }
+  }
+}
