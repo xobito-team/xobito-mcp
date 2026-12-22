@@ -7,7 +7,7 @@ Connects Claude to your Xobito workspace through the hosted Xobito MCP server at
 - **Claude Code:** `/plugin marketplace add xobito-team/xobito-mcp`, then `/plugin install xobito@xobito-plugins`. Run `/mcp` and authenticate `xobito`.
 
 ## What it does
-Look up contacts and chats, read conversations, send WhatsApp template or in-window service messages, create and monitor broadcasts, manage tasks, catalog and products. The bundled skill makes Claude confirm recipient, text and audience size before anything is sent.
+Look up contacts and chats, read conversations, send WhatsApp template or in-window service messages, monitor, pause, resume or cancel broadcasts, manage tasks, catalog and products. The bundled skill makes Claude confirm recipient, text and audience size before anything is sent.
 
 ## What the plugin runs, sends and fetches
 - Runs no local code or scripts. It only declares one remote MCP server (`https://mcp.xobito.com/mcp`) and one skill (instructions only).
